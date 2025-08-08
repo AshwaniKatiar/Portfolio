@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashwani Kumar Patel | Aspiring Software Developer</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Style.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="glass-effect fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-wider">
+                Ashwani<span class="accent-gradient">Patel</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="nav-link text-slate-300 hover:text-white">About</a>
+                <a href="#projects" class="nav-link text-slate-300 hover:text-white">Projects</a>
+                <a href="#skills" class="nav-link text-slate-300 hover:text-white">Skills</a>
+                <a href="#contact" class="nav-link text-slate-300 hover:text-white">Contact</a>
+            </nav>
+            <button id="mobile-menu-btn" class="md:hidden">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-neutral-800">About</a>
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-neutral-800">Projects</a>
+                <a href="#skills" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-neutral-800">Skills</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-neutral-800">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6">
+
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center">
+            <div class="max-w-4xl">
+                <p class="text-lg text-indigo-400 font-medium mb-2">Hi, my name is Ashwani Kumar Patel.</p>
+                <h1 class="text-5xl md:text-7xl font-bold tracking-tighter text-slate-100 mb-4">I build things for the web.</h1>
+                <p class="text-xl md:text-2xl text-slate-400 max-w-3xl mb-8">
+                    I'm an aspiring software developer with a passion for building clean, user-friendly web applications and a drive to solve real-world problems.
+                </p>
+                <div class="flex items-center space-x-4">
+                    <a href="#projects" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-6 rounded-lg transition-transform duration-300 hover:scale-105">
+                        View My Work
+                    </a>
+                    <a href="https://github.com/Ashwanikatiar" target="_blank" class="text-slate-300 hover:text-white transition duration-300 flex items-center space-x-2">
+                        <i data-lucide="github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="grid md:grid-cols-5 gap-10 items-center">
+                <div class="md:col-span-3 text-lg text-slate-300 space-y-4">
+                    <p>
+                        Hello! I'm Ashwani. I've always been fascinated by the process of turning a simple idea into something tangible that people can interact with. That curiosity is what led me down the path of software development, and it's the energy I bring to every project I tackle.
+                    </p>
+                    <p>
+                        For me, the best way to learn is by doing. Building projects like a Spotify clone wasn't just about replicating a design; it was a deep dive into how a complex application works, teaching me the importance of precision and persistence in crafting a great user experience.
+                    </p>
+                    <p>
+                        I'm now looking to bring that dedication to a team where I can not only contribute my skills but also grow under the guidance of experienced mentors. I thrive on collaboration and am eager to help build products that are both beautiful and impactful.
+                    </p>
+                     <p>
+                        When I'm not at my computer, you can usually find me exploring new open-source projects or catching a local cricket match with friends.
+                    </p>
+                    <div class="mt-8">
+                        <a href="resume.pdf" download="Ashwani-Kumar-Patel-Resume.pdf" class="inline-flex items-center gap-2 bg-neutral-800 hover:bg-neutral-700 border border-neutral-600 text-white font-semibold py-3 px-6 rounded-lg transition-transform duration-300 hover:scale-105">
+                            <i data-lucide="download"></i>
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="md:col-span-2 flex justify-center">
+                    <div class="relative w-64 h-64">
+                         <img src="Passport.jpg" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/400x400/171717/e2e8f0?text=Ashwani';"
+                             alt="Ashwani Kumar Patel" 
+                             class="rounded-lg object-cover w-full h-full z-10 relative shadow-lg">
+                        <div class="absolute -top-2 -left-2 w-full h-full border-2 border-indigo-500 rounded-lg transform rotate-[-3deg]"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My Work</h2>
+            <div class="space-y-16">
+
+                <!-- Project 1: Everest Coaching Classes -->
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="order-2 md:order-1">
+                        <p class="text-indigo-400 font-semibold">Featured Project</p>
+                        <h3 class="text-2xl font-bold text-slate-100 mb-4">Everest Coaching Classes (Web)</h3>
+                        <div class="bg-neutral-800 p-6 rounded-lg shadow-lg mb-4">
+                            <p class="text-slate-300">
+                                A local coaching center needed a professional online presence to attract new students and provide information about their courses. I developed a fully responsive informational website from the ground up to serve as their digital front door.
+                            </p>
+                            <p class="text-slate-300 mt-2">
+                                **Key Learning:** This project was a deep dive into core web development. I learned how to structure semantic HTML, create a fully responsive layout with CSS Flexbox and Grid, and use JavaScript for DOM manipulation to create interactive elements.
+                            </p>
+                        </div>
+                        <ul class="flex flex-wrap gap-2 mb-4 text-sm text-slate-400">
+                            <li class="bg-neutral-700 px-2 py-1 rounded">HTML5</li>
+                            <li class="bg-neutral-700 px-2 py-1 rounded">CSS3</li>
+                            <li class="bg-neutral-700 px-2 py-1 rounded">JavaScript</li>
+                        </ul>
+                        <div class="flex items-center space-x-4">
+                            <a href="https://github.com/AshwaniKatiar/Everest-Coaching-Classes" target="_blank" class="text-slate-300 hover:text-indigo-400 transition duration-300" title="View Code on GitHub"><i data-lucide="github" class="w-6 h-6"></i></a>
+                            <a href="#" class="text-slate-300 hover:text-indigo-400 transition duration-300" title="View Live Demo"><i data-lucide="external-link" class="w-6 h-6"></i></a>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <a href="#">
+                           <img src="Everest.png" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e1b4b/e2e8f0?text=Project+1';"
+                                alt="Everest Coaching Classes website screenshot" 
+                                class="rounded-lg shadow-lg hover:shadow-indigo-500/20 transition-all duration-300 transform hover:-translate-y-1">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Spotify Clone -->
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <a href="#">
+                            <img src="Spotify.png" 
+                                 onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e1b4b/e2e8f0?text=Project+2';"
+                                 alt="Spotify Clone project screenshot" 
+                                 class="rounded-lg shadow-lg hover:shadow-indigo-500/20 transition-all duration-300 transform hover:-translate-y-1">
+                        </a>
+                    </div>
+                    <div>
+                        <p class="text-indigo-400 font-semibold">Featured Project</p>
+                        <h3 class="text-2xl font-bold text-slate-100 mb-4">Spotify Clone</h3>
+                        <div class="bg-neutral-800 p-6 rounded-lg shadow-lg mb-4">
+                            <p class="text-slate-300">
+                                The challenge was to replicate the complex and iconic UI of the Spotify web player, focusing on creating a responsive layout and implementing core music playback functionalities.
+                            </p>
+                             <p class="text-slate-300 mt-2">
+                                **Key Learning:** This project was an excellent exercise in front-end precision. I gained significant experience with the HTML5 Audio API for media playback and honed my CSS skills to match a professional design. Implementing interactive elements like the dynamic progress bar with vanilla JavaScript strengthened my understanding of event handling.
+                            </p>
+                        </div>
+                        <ul class="flex flex-wrap gap-2 mb-4 text-sm text-slate-400">
+                            <li class="bg-neutral-700 px-2 py-1 rounded">HTML5</li>
+                            <li class="bg-neutral-700 px-2 py-1 rounded">CSS3</li>
+                            <li class="bg-neutral-700 px-2 py-1 rounded">JavaScript</li>
+                        </ul>
+                        <div class="flex items-center space-x-4">
+                            <a href="https://github.com/AshwaniKatiar/Spotify-Clone" target="_blank" class="text-slate-300 hover:text-indigo-400 transition duration-300" title="View Code on GitHub"><i data-lucide="github" class="w-6 h-6"></i></a>
+                            <a href="http://spotify-clone.ashwani/" target="_blank" class="text-slate-300 hover:text-indigo-400 transition duration-300" title="View Live Demo"><i data-lucide="external-link" class="w-6 h-6"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title">My Tech Stack</h2>
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Languages -->
+                <div class="bg-neutral-800/50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-slate-100 mb-4">Languages</h3>
+                    <ul class="space-y-2 text-slate-300">
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>JavaScript (ES6+)</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>Python</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>HTML5</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>CSS3</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>SQL</li>
+                    </ul>
+                </div>
+
+                <!-- Frameworks & Libraries -->
+                <div class="bg-neutral-800/50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-slate-100 mb-4">Frameworks & Libraries</h3>
+                    <ul class="space-y-2 text-slate-300">
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>React</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>Node.js</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>Express.js</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>Tailwind CSS</li>
+                    </ul>
+                </div>
+
+                <!-- Databases -->
+                <div class="bg-neutral-800/50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-slate-100 mb-4">Databases</h3>
+                    <ul class="space-y-2 text-slate-300">
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>MongoDB</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>PostgreSQL</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>MySQL</li>
+                    </ul>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="bg-neutral-800/50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-slate-100 mb-4">Tools & Platforms</h3>
+                    <ul class="space-y-2 text-slate-300">
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>Git & GitHub</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>VS Code</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>Figma</li>
+                        <li class="flex items-center gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-indigo-400"></i>AWS (S3, EC2)</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section text-center">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="max-w-xl mx-auto text-lg text-slate-300 mb-8">
+                I'm currently open to new opportunities and collaborations. Whether you have a question or just want to say hi, my inbox is always open. I'll get back to you as soon as I can!
+            </p>
+            <a href="mailto:ashwanikatiar@gmail.com" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-8 rounded-lg transition-transform duration-300 hover:scale-105">
+                Say Hello
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-slate-400 text-sm">
+        <p>
+            Designed & Built by Ashwani Kumar Patel.
+        </p>
+        <p>
+            Hosted on Wednesday, August 6, 2025 in Varanasi, UP.
+        </p>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileNavLinks = mobileMenu.querySelectorAll('a');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Active Nav Link on Scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav a.nav-link');
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.4 // 40% of the section must be visible
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href').substring(1) === entry.target.id) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+        
+        // Header shadow on scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-lg');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+        });
+
+    </script>
+</body>
+</html>
